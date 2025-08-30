@@ -1,0 +1,115 @@
+/* Import Comic Font */
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+/* CSS Variables for our Comic Theme */
+:root {
+  --comic-bg: #fdf6e3; /* Old paper color */
+  --comic-panel: #ffffff;
+  --comic-border: #2d2d2d;
+  --comic-primary: #d93025; /* Hero Red */
+  --comic-secondary: #007bff; /* Hero Blue */
+  --comic-accent: #ffc107; /* Action Yellow */
+  --comic-font: 'Bangers', cursive;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  background-color: var(--comic-bg);
+  background-image: radial-gradient(circle at 1px 1px, rgba(0,0,0,0.2) 1px, transparent 0);
+  background-size: 20px 20px; /* Halftone dots effect */
+  color: var(--comic-border);
+}
+
+/* === UTILITY CLASSES === */
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* === COMIC STYLES === */
+.comic-panel {
+  background: var(--comic-panel);
+  border: 4px solid var(--comic-border);
+  border-radius: 4px;
+  padding: 1.5rem;
+  box-shadow: 8px 8px 0px -2px var(--comic-border);
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.comic-button {
+  font-family: var(--comic-font);
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 10px 25px;
+  margin: 5px;
+  border: 3px solid var(--comic-border);
+  border-radius: 2px;
+  background: var(--comic-accent);
+  color: var(--comic-border);
+  box-shadow: 4px 4px 0 var(--comic-border);
+  cursor: pointer;
+  transition: all 0.1s ease-in;
+}
+
+.comic-button:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--comic-border);
+}
+
+.comic-button.primary { background-color: var(--comic-secondary); color: white; }
+.comic-button.danger { background-color: var(--comic-primary); color: white; }
+.comic-button:disabled { background: #ccc; cursor: not-allowed; box-shadow: none; transform: none; }
+
+
+.comic-input, .comic-textarea {
+    width: 100%;
+    padding: 12px;
+    border: 3px solid var(--comic-border);
+    background-color: #fefefe;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+}
+.comic-input:focus, .comic-textarea:focus {
+    outline: none;
+    box-shadow: inset 3px 3px 0px var(--comic-accent);
+}
+
+h1, h2, h3 { font-family: var(--comic-font); letter-spacing: 2px; text-transform: uppercase; color: var(--comic-primary); text-shadow: 2px 2px 0 var(--comic-border); }
+a { color: var(--comic-secondary); text-decoration: none; font-weight: bold; }
+a:hover { text-decoration: underline; }
+
+.page-title { background-color: var(--comic-primary); color: var(--comic-bg); padding: 1rem 2rem; display: inline-block; transform: skew(-15deg); margin-bottom: 2rem; border: 3px solid var(--comic-border); }
+.page-title h1 { color: var(--comic-bg); transform: skew(15deg); margin: 0; text-shadow: 2px 2px 0 var(--comic-border); }
+
+.form-group { margin-bottom: 1.5rem; }
+.form-group label { display: block; font-family: var(--comic-font); font-size: 1.5rem; letter-spacing: 1px; margin-bottom: 0.5rem; }
+
+.status-tag {
+  font-family: var(--comic-font);
+  padding: 5px 10px;
+  border-radius: 4px;
+  color: white;
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
+.status-pending { background-color: var(--comic-accent); color: var(--comic-border); }
+.status-approved { background-color: #28a745; }
+.status-rejected { background-color: var(--comic-primary); }
+
+.blog-content { 
+    line-height: 1.7; 
+    font-size: 1.1rem; 
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    max-width: 100%;
+}
+.blog-content h1, .blog-content h2, .blog-content h3 { color: var(--comic-border); text-shadow: none; }
+.blog-content p { margin-bottom: 1rem; }
+.blog-content code { background-color: #eee; padding: 2px 5px; border-radius: 4px; font-family: monospace; }
+.blog-content pre { background-color: #eee; padding: 1rem; border-radius: 4px; overflow-x: auto; }

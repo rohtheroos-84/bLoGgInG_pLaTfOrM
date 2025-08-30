@@ -1,0 +1,32 @@
+.comic-header {
+    background-color: var(--comic-secondary);
+    border-bottom: 5px solid var(--comic-border);
+    padding: 1rem 0;
+    color: white;
+}
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+.logo {
+    font-family: var(--comic-font);
+    font-size: 3rem;
+    color: var(--comic-accent);
+    text-shadow: 3px 3px 0 var(--comic-border);
+    text-decoration: none;
+}
+.comic-header nav { display: flex; gap: 1.5rem; align-items: center; }
+.comic-header nav a, .logout-btn {
+    font-family: var(--comic-font);
+    font-size: 1.5rem;
+    color: var(--comic-bg);
+    text-decoration: none;
+    transition: color 0.2s;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+}
+.comic-header nav a:hover, .logout-btn:hover { color: var(--comic-accent); text-decoration: none; }
