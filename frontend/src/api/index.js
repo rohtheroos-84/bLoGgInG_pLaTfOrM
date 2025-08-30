@@ -2,7 +2,7 @@ import axios from 'axios';  // Now we need axios for the real API
 // import * as mockApi from './mock.js'; // Comment out mock imports
 
 // --- REAL API CALLS ---
-const API = axios.create({ baseURL: 'http://localhost:4000/api' });
+const API = axios.create({ baseURL: 'https://zync-backend-xbt7.onrender.com/api' });
 
 API.interceptors.request.use((req) => {
     const token = localStorage.getItem('token');
