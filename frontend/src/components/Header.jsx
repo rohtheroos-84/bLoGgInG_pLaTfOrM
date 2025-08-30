@@ -15,7 +15,7 @@ const Header = () => {
     return (
         <header className="comic-header">
             <div className="container header-container">
-                <Link to="/" className="logo">!Zap!Zap!Zap!</Link>
+                <Link to="/" className="logo">ZyNc</Link>
                 <nav>
                     {user ? (
                         <>

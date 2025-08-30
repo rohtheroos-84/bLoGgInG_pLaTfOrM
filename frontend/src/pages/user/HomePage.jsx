@@ -279,7 +279,7 @@ const HomePage = () => {
                     marginBottom: '1rem',
                     textShadow: '3px 3px 0 var(--comic-border)'
                 }}>
-                    🚀 Welcome to !ZAP!ZAP!ZAP!
+                    🚀 Welcome to ZyNc
                 </h1>
                 <p style={{
                     fontSize: '1.3rem',

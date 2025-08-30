@@ -1,7 +1,7 @@
 {
-  "name": "express-mongo-starter",
+  "name": "zync-backend",
   "version": "1.0.0",
-  "description": "Starter template for Express + MongoDB projects",
+  "description": "ZyNc Comic-Themed Blog Platform Backend",
   "main": "server.js",
   "type": "module",
   "scripts": {
@@ -12,7 +12,9 @@
   "keywords": [
     "express",
     "mongodb",
-    "starter"
+    "blog",
+    "comic",
+    "zync"
   ],
   "author": "Aayush Menon",
   "license": "ISC",

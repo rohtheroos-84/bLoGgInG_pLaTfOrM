@@ -1,4 +1,4 @@
-# !ZAP!ZAP!ZAP! - Comic-Themed Blog Platform
+# ZyNc - Comic-Themed Blog Platform
 
 A full-stack blog application with a comic book theme, built with React, Node.js, Express, and MongoDB.
 
